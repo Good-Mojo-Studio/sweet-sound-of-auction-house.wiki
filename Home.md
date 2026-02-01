@@ -1,0 +1,1 @@
+Welcome to the Sweet Sound of Auction House wiki!
