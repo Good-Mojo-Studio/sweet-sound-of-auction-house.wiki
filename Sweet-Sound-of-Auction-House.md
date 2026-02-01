@@ -29,3 +29,13 @@ Then in the addon menu enable: **VDW**, **SSOA** and **SSOA_Options**
 When you logged in the game you can enter in the configuration with two ways.
 1. With the slash command /ssoa
 2. With the minimap addon button (the small Blizzard button near the minimap)
+
+---
+
+### Configuration
+https://github.com/Good-Mojo-Studio/sweet-sound-of-auction-house/wiki/Options-for-Sweet-Sound-of-Auction-House
+
+---
+
+### Full Change Log
+https://github.com/Good-Mojo-Studio/sweet-sound-of-auction-house/wiki/Full-Change-Log
