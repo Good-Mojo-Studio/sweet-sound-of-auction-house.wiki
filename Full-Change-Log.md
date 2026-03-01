@@ -1,3 +1,9 @@
+### Version 2.00.03
+- Now, you can choose to pray to the Gods for your auctions.
+- Some minor changes over the UI of options.
+
+---
+
 ### Version 2.00.02
 - .toc files have been updated; Addon works with version: 12.0.1.
 - Some minor changes over the UI of options.
