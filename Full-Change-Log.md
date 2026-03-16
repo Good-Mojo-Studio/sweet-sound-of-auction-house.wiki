@@ -1,3 +1,9 @@
+### Version 2.00.04
+- Some minor changes over the toc file.
+- Some minor changes over the tool tip.
+
+---
+
 ### Version 2.00.03
 - Now, you can choose to pray to the Gods for your auctions.
 - Some minor changes over the UI of options.
