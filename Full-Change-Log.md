@@ -1,3 +1,8 @@
+## Version 2.00.06
+- Added new translations to the messages of SSOA
+
+---
+
 ## Version 2.00.05
 - Minor changes over the toc file.
 - Bug has been exterminated; no more lua error when creating a profile.
