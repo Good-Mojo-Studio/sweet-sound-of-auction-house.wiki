@@ -1,3 +1,8 @@
+## Version 2.00.07
+- Some minor changes over the variables
+
+---
+
 ## Version 2.00.06
 - Added new translations to the messages of SSOA
 
