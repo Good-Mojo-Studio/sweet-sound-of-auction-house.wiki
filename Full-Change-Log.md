@@ -1,3 +1,9 @@
+## Version 2.00.08
+- Bug has been exterminated; no more lua error when opening the options
+- Some minor changes over the .toc file
+
+---
+
 ## Version 2.00.07
 - Some minor changes over the variables
 
