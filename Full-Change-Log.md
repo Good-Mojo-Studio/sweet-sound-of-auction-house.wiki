@@ -1,3 +1,10 @@
+## Version 2.01.00
+- .toc files have been updated; Addon works with version: 12.00.07
+- Some major changes over the Options UI; SSOA tries to be pretty
+- Some major changes over the Options code; SSOA tries to be slimmer
+
+---
+
 ## Version 2.00.08
 - Bug has been exterminated; no more lua error when opening the options
 - Some minor changes over the .toc file
