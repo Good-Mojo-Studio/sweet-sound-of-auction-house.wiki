@@ -1,3 +1,13 @@
+## Version 2.01.03
+- .toc files have been updated; Addon works with version: 12.01.05
+
+---
+
+## Version 2.01.02
+- .toc files have been updated; Addon works with version: 12.01.00
+
+---
+
 ## Version 2.01.01
 - Some major changes over the Options UI; SSOA tries to be pretty
 
